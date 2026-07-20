@@ -1,0 +1,12 @@
+Jul 20, 2026 6:13:42 AM hudson.remoting.Launcher createEngine
+INFO: Setting up agent: CodeAlpha-Agent
+Jul 20, 2026 6:13:42 AM hudson.remoting.Engine startEngine
+INFO: Using Remoting version: 3355.v388858a_47b_33
+Jul 20, 2026 6:13:42 AM org.jenkinsci.remoting.engine.WorkDirManager initializeWorkDir
+INFO: Using G:\CodeAlpha_JenkinsRemoting\agent\remoting as a remoting work directory
+Jul 20, 2026 6:13:44 AM hudson.remoting.Launcher$CuiListener status
+INFO: WebSocket connection open
+Jul 20, 2026 6:13:44 AM hudson.remoting.Launcher$CuiListener status
+INFO: Connected
+Jul 20, 2026 6:22:35 AM org.jvnet.winp.Native loadByUrl
+WARNING: DLL and EXE are inconsistently present on disk
